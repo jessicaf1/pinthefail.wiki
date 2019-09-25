@@ -1,1 +1,4 @@
-``js
+`{ entities:`
+ `users: {`
+`}`
+`}`
