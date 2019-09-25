@@ -1,11 +1,11 @@
-entities: {
-  users: {
-  }
+`entities: {`
+  `users: {`
+  `}`
 
 
-  pins: {
-  }
+  `pins: {`
+  `}`
 
-  boards: {
-  }
-}
+  `boards: {`
+  `}`
+`}`
