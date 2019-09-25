@@ -1,6 +1,6 @@
-### **database schema**
+# **database schema**
 
-**users**
+## **users**
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -14,7 +14,7 @@
 
 + add follows and followers in model-level validation
 
-**boards**
+## **boards**
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -25,7 +25,7 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       | 
 
-**pins**
+## **pins**
 
 | column name | datatype | details                        |
 |-------------|----------|--------------------------------|
