@@ -1,7 +1,6 @@
 ### **database schema**
 
-**USERS**
-
+**users**
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
