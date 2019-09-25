@@ -1,4 +1,4 @@
-Welcome to the blinkterest wiki!
+**database schema**
 
 **USERS**
 
