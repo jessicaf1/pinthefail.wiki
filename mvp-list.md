@@ -6,7 +6,7 @@ blinkterest is a pinterest clone that allows users to save images + ideas to boa
 
 ## plan
 
-### 1. hosting on heroku
+### 1. hosting on heroku (oct 1 2019)
 
 ### 2. new account creation + login + guest/demo login 
 
