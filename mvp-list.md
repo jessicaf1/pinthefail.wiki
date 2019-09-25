@@ -22,15 +22,15 @@ blinkterest is a pinterest clone that allows users to save images + ideas to boa
 + logged in users can pin images to boards
 + logged in users can see a list of their pins 
 
-### 5. follows (oct 8 2019: 1 day)
+### 5. follows (oct 8 2019: one day)
 + users can follow other users or boards
 + users can be followed by other users 
 
-### 6. discover feed on home page (oct 9 2019 : 2 days)
+### 6. discover feed on home page (oct 9 2019 : two days)
 + home page is filled with images
 + logged in users can pin these images to boards
 
-### 7. production README (oct 11 2019: .5 days)
+### 7. production README (oct 11 2019: half day)
 
 ### 8. bonus - private boards
 + users have option to make their boards private 
