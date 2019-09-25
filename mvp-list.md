@@ -1,23 +1,23 @@
-### mvp list
+# mvp list
 
 blinkterest is a pinterest clone that allows users to save images + ideas to boards of their choosing. 
 
 (it is blink-182 themed.)
 
-### plan
+## plan
 
-## 1. hosting on heroku
+### 1. hosting on heroku
 
-## 2. new account creation + login + guest/demo login 
+### 2. new account creation + login + guest/demo login 
 
-## 3. boards
+### 3. boards
 
-## 4. pins
+### 4. pins
 
-## 5. follows
+### 5. follows
 
-## 6. discover feed on home page
+### 6. discover feed on home page
 
-## 7. production README
+### 7. production README
 
-## 8. bonus - private boards
+### 8. bonus - private boards
