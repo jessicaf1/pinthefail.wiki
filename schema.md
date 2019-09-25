@@ -1,5 +1,7 @@
 Welcome to the blinkterest wiki!
 **USERS**
+
+
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
