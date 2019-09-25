@@ -2,4 +2,6 @@ welcome to the wiki for blinkterest
 
 ### blinkterest design documents
 
-[mvp list](https://github.com/jessicaf1/blinkterest/wiki/mvp-list)
++ [mvp list](https://github.com/jessicaf1/blinkterest/wiki/mvp-list)
+
++ [schema](https://github.com/jessicaf1/blinkterest/wiki/schema)
