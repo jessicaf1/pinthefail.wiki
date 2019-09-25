@@ -16,7 +16,7 @@ blinkterest is a pinterest clone that allows users to save images + ideas to boa
 ### 3. boards (oct 4 2019: two days)
 + logged in users can view + create boards
 + logged in users can pin images to a board of their own choosing
-+ logged in users can edit boards
++ logged in users can edit their boards
 
 ### 4. pins (oct 6 2019: two days)
 + logged in users can pin images to boards
