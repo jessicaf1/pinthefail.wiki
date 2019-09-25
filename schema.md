@@ -12,6 +12,7 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
+
 **boards**
 
 | column name | data type | details                        |
@@ -22,6 +23,7 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
++ add follows and followers in model-level validation
 
 **pins**
 
