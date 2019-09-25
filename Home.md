@@ -1,3 +1,3 @@
-welcome to the blinkterest wiki
+welcome to the wiki for blinkterest
 
 ### blinkterest design documents
