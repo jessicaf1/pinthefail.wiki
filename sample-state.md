@@ -38,7 +38,7 @@ entities: {
         2: {id: 2, 
         name: "small thing",
         board_id: 2,
-        user_id: [1,2] //(I know this will be some sort of polymorphic association, but not entirely sure how to do this here)
+        user_id: [1,2] //(I believe this will be some sort of polymorphic association, but not entirely sure how to do this here)
         image_url: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZGOtK0cGbvV2OA_IA5vvgtD805uTwOCQaV4ZAqllLzUpe3DpsNg"
         }
        
