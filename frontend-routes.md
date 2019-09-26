@@ -1,4 +1,4 @@
-** component organization:
+### component organization:
 + root
     + app 
         + navbar
