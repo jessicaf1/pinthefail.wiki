@@ -10,8 +10,8 @@ entities: {
             username: "peggysue42", 
             pinnedBoards: [0, 2],
             pinnedPins: [2]
-        },
-    }
+        }
+    },
     boards: {
         1: {
             id: 1, 
@@ -38,5 +38,15 @@ entities: {
         }
        
     }
+  ui: {
+      loading: true/false
+  },
+  errors: {
+      login: ["Invalid username and/or password"],
+       addpin: ["Pin has already been added to board"]
+  },
+  session: { currentUserId: 11 }
 }
+
+
 ```
