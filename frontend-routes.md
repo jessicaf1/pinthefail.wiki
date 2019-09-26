@@ -18,18 +18,18 @@ routes to render components:
 + /users/boards
    + UserBoards
 +  /feed
-    +BoardIndex
-       + BoardIndexItem
+     +BoardIndex
+         +BoardIndexItem
 + users/boards/boardId
    + BoardShow
 + 
 +  /users/pins 
    +
 + /boards
-    + BoardIndex
-       + BoardIndexItem
+     +BoardIndex
+         +BoardIndexItem
 + /boards/:boardID
        + BoardShow
 + /boards/pins
     + PinsIndex
-        + PinsIndexItem
+         +PinsIndexItem
