@@ -22,7 +22,7 @@ routes to render components:
 + /users/boards
    + UserBoards
 
-+  /feed
++ /feed
      +BoardIndex --> BoardIndexItem
 
 + users/boards/boardId
