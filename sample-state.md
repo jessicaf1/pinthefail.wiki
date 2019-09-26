@@ -3,12 +3,12 @@ entities: {
     users: {
         1: {id: 1,
             username: "jlf1988", 
-            pinnedBoards: [1, 2],
+            pinnedBoards: [1],
             pinnedPins: [2, 7]
         },
         2: {id: 2,
             username: "peggysue42", 
-            pinnedBoards: [0, 2],
+            pinnedBoards: [2],
             pinnedPins: [2]
         }
     },
@@ -16,13 +16,13 @@ entities: {
         1: {
             id: 1, 
             name: "small things",
-            pins: [4, 3],
+            pins: [2],
             userid: 1
         }
         2: {
             id: 1, 
             name: "roses by the stairs",
-            pins: [1, 2],
+            pins: [7],
             userid: 2
         }
     },
