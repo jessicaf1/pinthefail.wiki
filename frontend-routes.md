@@ -34,7 +34,7 @@ routes to render components:
 
 + /boards
      +BoardIndex
-         +BoardIndexItem
+          +BoardIndexItem
 
 + /boards/:boardID
        + BoardShow
