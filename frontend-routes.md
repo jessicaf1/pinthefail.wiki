@@ -16,14 +16,14 @@
 + /signup
    + SessionForm
 
++ /feed
+   + BoardIndex
+
 + /users/:userID
    + ProfileComponent 
 
 + /users/boards
    + UserBoards
-
-+ /feed
-     +BoardIndex --> BoardIndexItem
 
 + users/boards/boardId
    + BoardShow
