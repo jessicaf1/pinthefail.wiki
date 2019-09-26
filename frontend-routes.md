@@ -16,12 +16,20 @@ routes to render components:
 + /users/:userID
    + ProfileComponent 
 + /users/boards
-   + 
+   + UserBoards
++  /feed
+    +BoardIndex
+       ++ BoardIndexItem
++ users/boards/boardId
+   + BoardShow
++ 
 +  /users/pins 
    +
 + /boards
     + BoardIndex
-       + BoardIndexItem
+       ++ BoardIndexItem
++ /boards/:boardID
+       + BoardShow
 + /boards/pins
     + PinsIndex
-        + PinsIndexItem
+        ++ PinsIndexItem
