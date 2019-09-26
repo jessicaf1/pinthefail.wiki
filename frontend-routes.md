@@ -19,7 +19,7 @@ routes to render components:
    + UserBoards
 +  /feed
     +BoardIndex
-       ++ BoardIndexItem
+       + BoardIndexItem
 + users/boards/boardId
    + BoardShow
 + 
@@ -27,9 +27,9 @@ routes to render components:
    +
 + /boards
     + BoardIndex
-       ++ BoardIndexItem
+       + BoardIndexItem
 + /boards/:boardID
        + BoardShow
 + /boards/pins
     + PinsIndex
-        ++ PinsIndexItem
+        + PinsIndexItem
