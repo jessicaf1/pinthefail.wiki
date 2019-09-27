@@ -28,16 +28,13 @@
 + users/boards/boardId
    + BoardShow
 
-+  /users/pins 
-   
-
 + /boards
-     +BoardIndex
-          +BoardIndexItem
+    + BoardIndex
+         + BoardIndexItem
 
 + /boards/:boardID
        + BoardShow
 
 + /boards/pins
     + PinsIndex
-         +PinsIndexItem
+         + PinsIndexItem
