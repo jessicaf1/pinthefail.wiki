@@ -7,9 +7,12 @@
 + DELETE /api/session - log out user 
 
 ## boards
-+ GET /api/boards 
-+ GET /api/boards/:id
-+ POST /api/chirps 
-+ PATCH
++ GET /api/boards - returns board index
++ GET /api/boards/:id - returns a specific board
++ POST /api/boards - creates a new board 
++ PATCH /api/boards/:id - add a pin to a board 
++ DELETE /api/boards/:id - deletes a board
 
 ## pins
++ GET /api/pins - returns pins index 
++ GET /api/pins/:id - returns a specific pin 
