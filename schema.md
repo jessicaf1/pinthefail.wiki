@@ -12,7 +12,7 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-+ add follows and followers in model-level validation
++ add follows and followers in model-level validation - or should this be a table itself?
 
 ## **boards**
 
