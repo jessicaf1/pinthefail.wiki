@@ -32,8 +32,8 @@
     + BoardIndex
          + BoardIndexItem
 
-+ /boards/:boardID
-       + BoardShow
++ /boards/:boardId 
+    + BoardShow
 
 + /boards/pins
     + PinsIndex
