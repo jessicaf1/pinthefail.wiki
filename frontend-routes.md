@@ -35,6 +35,9 @@
 + /boards/:boardId 
     + BoardShow
 
++ /boards/:boardId/edit
+    + BoardForm
+
 + /boards/pins
     + PinsIndex
          + PinsIndexItem
