@@ -17,7 +17,7 @@
    + SessionForm
 
 + /feed
-   + BoardIndex
+   + PinsIndex
 
 + /users/:userID
    + ProfileComponent 
