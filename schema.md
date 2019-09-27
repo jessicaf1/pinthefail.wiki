@@ -13,6 +13,8 @@
 | updated_at      | datetime  | not null                  |
 
 + add follows and followers in model-level validation - or should this be a table itself?
+/ having some trouble wrapping my head around the fact that pins can belong to many boards and also to many users, and how to account for this in the schema
+
 
 ## **boards**
 
