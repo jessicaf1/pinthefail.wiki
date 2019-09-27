@@ -16,3 +16,5 @@
 ## pins
 + GET /api/pins - returns pins index 
 + GET /api/pins/:id - returns a specific pin 
++ POST /api/pins - creates a new pin 
++ DELETE /api/pins/:id - deletes a pin (although this should only be a user-created pin)
