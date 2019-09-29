@@ -1,6 +1,6 @@
-welcome to the wiki for blinkterest
+welcome to the wiki for pinthefail
 
-### blinkterest design documents
+### pinthefail design documents
 
 + [mvp list](https://github.com/jessicaf1/blinkterest/wiki/mvp-list)
 + [schema](https://github.com/jessicaf1/blinkterest/wiki/schema)
