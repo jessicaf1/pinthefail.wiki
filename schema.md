@@ -7,6 +7,10 @@
 | id              | integer   | not null, primary key     |
 | username        | string    | not null, indexed, unique |
 | email           | string    | not null, indexed, unique |
+| f_name          | string    | not null                  |
+| l_name          | string    | not null                  |
+| location        | string    | not null                  |
+| description     | string    | not null                  |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
@@ -34,9 +38,8 @@
 |-------------|----------|--------------------------------|
 | id          | integer  | not null, primary key          |
 | name        | string   | not null                       |
-| image_url   | string   | not null                       |
+| link_url    | string   | not null                       |
 | user_id     | integer  | not null, indexed, foreign key |
-| board_id    | integer  | not null, indexed, foreign key |
 | created_at  | datetime | not null                       |
 | updated_at  | datetime | not null                       |
 
