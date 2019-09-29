@@ -44,3 +44,10 @@
 | updated_at  | datetime | not null                       |
 
 + does the pin's user_id change when the pin is pinned by a user?
+
+## **boards-pins**
+
+| column name | data type | details |
+|-------------|-----------|---------|
+| board_id    | integer   |         |
+| pin_id      | integer   |         |
