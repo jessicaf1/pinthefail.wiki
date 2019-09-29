@@ -1,5 +1,7 @@
 ## users
 + GET /api/users - returns users 
++ GET /api/users/:id - get route of specific user 
++ PATCH /api/users/:id - let users update profile information 
 + POST /api/users - signs up new users 
 
 ## session
