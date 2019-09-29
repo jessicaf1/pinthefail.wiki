@@ -38,6 +38,6 @@
 + /boards/:boardId/edit
     + BoardForm
 
-+ /boards/pins
++ /boards/pins (pinterest does not have a /pins - should I?)
     + PinsIndex
-         + PinsIndexItem
+         + PinsIndexItem 
