@@ -38,3 +38,5 @@
 | board_id    | integer  | not null, indexed, foreign key |
 | created_at  | datetime | not null                       |
 | updated_at  | datetime | not null                       |
+
++ does the pin's user_id change when the pin is pinned by a user?
