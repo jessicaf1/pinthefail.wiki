@@ -1,7 +1,8 @@
 # mvp list
 
-blinkterest is a pinterest clone that allows users to save images + ideas to boards of their choosing. 
+pinthefail is a pinterest clone that allows users to save images + ideas to boards of their choosing. 
 
+it is a safe space for people to pin a fail on things they hate.
 
 ## plan
 
