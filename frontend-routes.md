@@ -20,7 +20,7 @@
    + PinsIndex
 
 + /users/:userID
-   + ProfileComponent 
+   + ProfileComponent, UserBoardsIndex, UserBoardIndexItems
 
 + /users/boards
    + UserBoards
@@ -28,16 +28,18 @@
 + users/boards/boardId
    + BoardShow
 
++ users/:id/boards
+    + render user's information and board component 
+
++ users/:id/boards/:boardId
+    + renders PinIndex and PinIndexItems //do you mean for a specific board?
+
++ users/:id/pins
+    + render user's information and pin component 
+
 + /boards
     + BoardIndex
          + BoardIndexItem
 
 + /boards/:boardId 
     + BoardShow
-
-+ /boards/:boardId/edit
-    + BoardForm
-
-+ /boards/pins (pinterest does not have a /pins - should I?)
-    + PinsIndex
-         + PinsIndexItem 
