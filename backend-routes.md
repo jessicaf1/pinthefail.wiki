@@ -20,3 +20,4 @@
 + GET /api/pins/:id - returns a specific pin 
 + POST /api/pins - creates a new pin 
 + DELETE /api/pins/:id - deletes a pin (although this should only be a user-created pin)
++ PATCH /api/pins/:id - update information for a specific pin
