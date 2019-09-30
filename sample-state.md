@@ -4,10 +4,14 @@ entities: {
         1: {id: 1,
             username: "jlf1988", 
             pinnedBoards: [1],
+            followedUserIds: [2],
+            followedBoardIds: [1]
         },
         2: {id: 2,
             username: "peggysue42", 
-            pinnedBoards: [2]
+            pinnedBoards: [2],
+            followedUserIds: [1],
+            followedBoardIds: [2]
         }
     },
     boards: {
