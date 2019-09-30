@@ -51,3 +51,11 @@
 |-------------|-----------|---------|
 | board_id    | integer   |         |
 | pin_id      | integer   |         |
+
+## **follows**
+
+| column name | data type | details  |
+|-------------|-----------|----------|
+| follower_id | integer   | not null |
+| followee_id | integer   | not null |
+| follow_type | string    | not null |
