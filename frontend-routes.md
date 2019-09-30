@@ -37,9 +37,5 @@
 + users/:id/pins
     + render user's information and pin component 
 
-+ /boards
-    + BoardIndex
-         + BoardIndexItem
-
 + /boards/:boardId 
     + BoardShow
