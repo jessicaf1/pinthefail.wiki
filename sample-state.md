@@ -39,7 +39,7 @@ entities: {
         2: {id: 2, 
         name: "dan and blair",
         boardId: 2,
-        userId: [1,2] //(I believe this will be some sort of polymorphic association, but not entirely sure how to do this here)
+        userId: [1,2] 
         }
     },
   ui: {
