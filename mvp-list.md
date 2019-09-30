@@ -13,12 +13,14 @@ it is a safe space for people to pin a fail on things they hate.
 + users can use demo log in to use site
 + users can't pin, add items to board, follow, etc. unless logged in
 
-### 3. boards (oct 4 2019: two days)
+### 3. user profiles (oct 4 2019: two days)
++ users have profiles
++ user pins and boards are viewable on user profiles
+
+### 4. boards + pins (oct 6 2019: two days)
 + logged in users can view + create boards
 + logged in users can pin images to a board of their own choosing
 + logged in users can edit their boards
-
-### 4. pins (oct 6 2019: two days)
 + logged in users can pin images to boards
 + logged in users can see a list of their pins 
 
