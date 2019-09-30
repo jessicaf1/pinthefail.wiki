@@ -17,25 +17,27 @@ entities: {
     boards: {
         1: {
             id: 1, 
-            name: "small things",
+            name: "babies",
+            description: "babies are terrible",
             pins: [2],
             userid: 1
         }
         2: {
             id: 1, 
-            name: "roses by the stairs",
+            name: "gossip girl",
+            description: "the worst gossip girl relationships",
             pins: [7],
             userid: 2
         }
     },
     pins: {
         7: {id: 7, 
-        name: "rose",
+        name: "baby in adult clothes",
         boardId: 1,
         userId: 1,
         }
         2: {id: 2, 
-        name: "a tiny thing",
+        name: "dan and blair",
         boardId: 2,
         userId: [1,2] //(I believe this will be some sort of polymorphic association, but not entirely sure how to do this here)
         }
